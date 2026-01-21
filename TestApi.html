@@ -1,0 +1,13 @@
+<body>
+    <script>
+
+        //call my first api
+        fetch("http://localhost:3000/posts").then((data)=>{
+            return data.json()
+        }).then((data)=>{
+            console.log(data);
+        })
+
+        
+    </script>
+</body>
